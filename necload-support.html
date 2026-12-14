@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support &amp; FAQ — NECLoad</title>
+<style>
+  :root{--ink:#16213a;--sub:#5b6478;--line:#e6e9f0;--brand:#0f4c81;--bg:#f6f8fc}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:40px 0 8px}
+  header a{color:var(--sub);text-decoration:none;font-size:14px}
+  h1{font-size:26px;margin:12px 0 4px;letter-spacing:-.01em}
+  .meta{color:var(--sub);font-size:13px;margin:0 0 24px}
+  main{padding-bottom:48px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 16px}
+  h2{font-size:17px;margin:0 0 10px}
+  .qa{margin:16px 0}.qa h3{font-size:15px;margin:0 0 6px}.qa p{margin:0;color:#2b3348}
+  ul{margin:0;padding-left:20px}li{margin:7px 0}
+  a{color:var(--brand)}
+  .note{font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Support &amp; FAQ — NECLoad</h1>
+<p class="meta">Dwelling load and service size, NEC 220.82 optional method</p>
+</header>
+<main>
+<section>
+<h2>Contact</h2>
+<p>Email: <a href="mailto:463102527@qq.com">463102527@qq.com</a></p>
+<p>In the app, open <strong>Feedback</strong> to compose a message in your system mail app. The app writes a draft and uploads nothing until you send it yourself.</p>
+</section>
+
+<section>
+<h2>Quick facts</h2>
+<ul>
+<li><strong>Platform:</strong> iPhone and iPad; Apple ecosystem only. Not on Android or web.</li>
+<li><strong>Language:</strong> English only.</li>
+<li><strong>Regions:</strong> all overseas App Store regions except mainland China.</li>
+<li><strong>Data posture:</strong> local-first; no account, no backend, no analytics SDK.</li>
+<li><strong>Pricing:</strong> one-time purchase at $6.99. No subscription, no in-app purchase.</li>
+</ul>
+</section>
+
+<section>
+<h2>What it does</h2>
+<ul>
+<li>Computes the 220.82 general load: 3 VA per square foot, 1,500 VA per 20 A small-appliance circuit, 1,500 VA laundry, 100% of the first 3 kVA with 35% of the remainder.</li>
+<li>Adds fastened-in-place appliances at nameplate, listed one by one, so the total can be checked line by line.</li>
+<li>Takes the largest of the 220.82(C) heating and cooling options, including the 65% treatment for heat pump aux heat and up to four separately controlled electric heating units.</li>
+<li>Returns total VA, amps at 240 V and the recommended standard service: 100, 125, 150, 200, 225, 320 or 400 A.</li>
+<li>Runs the check backwards: pick an existing service and see the spare amps left, or that the load is already over capacity.</li>
+<li>Keeps named dwellings, so a remodel, a rental and a new build keep separate numbers.</li>
+</ul>
+</section>
+
+<section>
+<h2>Frequently asked questions</h2>
+<div class="qa">
+<h3>Which method is used?</h3>
+<p>The optional method in NEC 220.82 for a single dwelling unit. The app shows each step: general load, appliance load at 100%, then the heating or cooling option it selected and why.</p>
+</div>
+<div class="qa">
+<h3>Why is only part of the general load counted at 100%?</h3>
+<p>Because 220.82(C) applies demand factors. The first 3 kVA of the general load counts at 100% and everything above it at 35%. The app prints both parts separately so the arithmetic is auditable.</p>
+</div>
+<div class="qa">
+<h3>I have a heat pump with electric aux heat. How is that handled?</h3>
+<p>The app treats heat pump aux heat at 65% when it is the largest option, and up to four separately controlled electric heating units at 65% as well, then compares those against the other 220.82(C) choices and keeps the largest.</p>
+</div>
+<div class="qa">
+<h3>Can I check an existing 200 A service?</h3>
+<p>Yes. Enter the existing service size and the app shows the spare amps left after the calculated load, or that the load already exceeds it. That is the number to bring to a panel upgrade conversation.</p>
+</div>
+<div class="qa">
+<h3>Does it store my dwellings?</h3>
+<p>Only on device, under the names you give them. There is no account, no backend and no subscription.</p>
+</div>
+</section>
+
+<section>
+<h2>Known limits</h2>
+<p>NECLoad is an estimating tool. It is not a stamped electrical design and it does not replace the adopted code edition, local amendments, the authority having jurisdiction, conductor ampacity, overcurrent protection or a site visit. Values are planning estimates.</p>
+<p class="note">Last updated: December 14, 2026. NECLoad is an independent product; it is not affiliated with, endorsed by, or sponsored by the National Fire Protection Association.</p>
+</section>
+</main>
+</div>
+</body>
+</html>
