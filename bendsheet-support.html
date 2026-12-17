@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BendSheet — Support</title>
+<style>
+  :root{--ink:#16213a;--sub:#5b6478;--line:#e6e9f0;--brand:#0f4c81;--bg:#f6f8fc}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:40px 0 8px}
+  header a{color:var(--sub);text-decoration:none;font-size:14px}
+  h1{font-size:26px;margin:12px 0 4px;letter-spacing:-.01em}
+  .meta{color:var(--sub);font-size:13px;margin:0 0 24px}
+  main{padding-bottom:48px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 16px}
+  h2{font-size:17px;margin:0 0 10px}
+  ul{margin:0;padding-left:20px}li{margin:7px 0}
+  a{color:var(--brand)}
+  .note{font-size:12px;color:var(--sub)}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>BendSheet — Support</h1>
+<p class="meta">Conduit bending math, checked against the card</p>
+</header>
+<main>
+<section>
+<h2>What BendSheet does</h2>
+<p>It computes offset, 3-bend saddle and segmented-bend marks for EMT, rigid and PVC conduit, and it shows two numbers side by side: the exact trigonometric value and the value you get from the bender's printed multiplier card, plus the difference between them. No account, no server, no subscription.</p>
+</section>
+
+<section>
+<h2>Why are the two numbers different?</h2>
+<p>The card numbers are rounded. For a 10 degree bend the card says 6, so 1.5 in of offset gives 9 in between marks, while the exact cosecant gives 8 5/8 in. BendSheet shows both so you can pick one and know which you are following. If your crew works from the card, use the card column; if you need the mark to land on the money, use the exact column.</p>
+</section>
+
+<section>
+<h2>Reference values</h2>
+<table>
+<tr><th>Angle</th><th>Exact multiplier</th><th>Card</th></tr>
+<tr><td>10&deg;</td><td>5.7588</td><td>6</td></tr>
+<tr><td>22.5&deg;</td><td>2.6131</td><td>2.6</td></tr>
+<tr><td>30&deg;</td><td>2.0000</td><td>2</td></tr>
+<tr><td>45&deg;</td><td>1.4142</td><td>1.4</td></tr>
+<tr><td>60&deg;</td><td>1.1547</td><td>1.2</td></tr>
+</table>
+</section>
+
+<section>
+<h2>Take-up is yours to set</h2>
+<p>BendSheet does not ship a take-up table, because take-up is a property of your bender, not of the pipe. If your 1/2 in EMT bender has 5 in of take-up, type 5 and the 90 stub mark becomes stub minus 5. The app remembers it per bender so you are not retyping it every job.</p>
+</section>
+
+<section>
+<h2>Which mark on the bender?</h2>
+<p>Every result screen prints the order: arrow, then star, then the second arrow, and says which mark each number belongs on. For a saddle or a segmented bend the app also gives the spacing and the chord so you can check the pipe between shots.</p>
+</section>
+
+<section>
+<h2>The angle meter does not move</h2>
+<p>The meter needs motion access. Check Settings, Privacy and Security, Motion and Fitness, and turn BendSheet on. If the device is on a flat surface or the sensor is unavailable, the app turns the meter off and keeps the calculator working; you can type the angle by hand.</p>
+</section>
+
+<section>
+<h2>Widget, Shortcuts and Siri</h2>
+<p>The widget shows your last result. Shortcuts and Siri can ask for an offset, a saddle or a segmented bend and will answer with the same marks. Nothing is sent anywhere; the answers come from the on-device engine.</p>
+</section>
+
+<section>
+<h2>Purchases and restore</h2>
+<p>BendSheet is a one-time purchase. There are no subscriptions and no in-app purchases. If you changed devices, use the App Store account you bought it with; nothing else is needed.</p>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>Send a note with your conduit size, angle, offset depth or saddle height and the numbers you expected: <a href="mailto:463102527@qq.com">463102527@qq.com</a></p>
+<p class="note">BendSheet is published by an individual developer, Xing Li. It is an independent product and is not affiliated with, endorsed by, or sponsored by any bender or conduit manufacturer. Always follow the bender manufacturer's instructions for your tool and your local code for the installation.</p>
+</section>
+</main>
+</div>
+</body>
+</html>
