@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — SnowLoad</title>
+<style>
+  :root{--ink:#0E1416;--sub:#6B7A80;--line:#DDE7E3;--brand:#00876B;--bg:#F5FAF8}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  .wrap{max-width:720px;margin:0 auto;padding:32px 20px 48px}
+  h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
+  .meta{color:var(--sub);font-size:13px;margin:0 0 24px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 16px}
+  h2{font-size:17px;margin:0 0 10px}
+  p{margin:0 0 10px}
+  ul{margin:0;padding-left:20px}li{margin:7px 0}
+  a{color:var(--brand)}
+  code{background:#EEF5F2;padding:1px 5px;border-radius:4px;font-size:13px}
+  .note{font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Support — SnowLoad</h1>
+<p class="meta">ASCE 7-16 chapter 7 roof snow loads, on device</p>
+
+<section>
+<h2>Contact</h2>
+<p>Email <a href="mailto:463102527@qq.com">463102527@qq.com</a>. A useful message includes the ground snow load you used, the roof slope, the terrain and exposure you picked, and the number the app returned. We answer calculation questions and bug reports; we do not certify designs.</p>
+</section>
+
+<section>
+<h2>Where do I get the ground snow load?</h2>
+<p>From the ASCE 7 hazard map for your site, or from the authority having jurisdiction — many building departments publish a ground snow load table by county or by elevation. The app deliberately does not bundle one: a stale table inside an app is more dangerous than no table, because it looks authoritative. Type the value in psf and the rest follows.</p>
+</section>
+
+<section>
+<h2>Which inputs drive the answer?</h2>
+<ul>
+<li><code>pg</code> — ground snow load in psf, from the map or the AHJ.</li>
+<li><code>slope</code> — inches of rise per 12 inches of run. 4 means 4:12, about 18.4°.</li>
+<li><strong>Terrain category</strong> and <strong>exposure</strong> set Ce from Table 7.3-1. City core with fully exposed is not a valid combination, and the app says so rather than inventing a number.</li>
+<li><strong>Thermal condition</strong> sets Ct: heated 1.0, cold ventilated 1.1, unheated 1.2, kept below freezing 1.3, continuously heated greenhouse 0.85.</li>
+<li><strong>Risk category</strong> sets Is: I 0.8, II 1.0, III 1.1, IV 1.2.</li>
+<li><strong>Slippery surface</strong> moves the Cs breakpoint, which matters above roughly 5°.</li>
+</ul>
+</section>
+
+<section>
+<h2>Why is the minimum load sometimes the answer?</h2>
+<p>Section 7.3.4 keeps a floor under the balanced load on roofs flatter than 15°: <code>pm = Is × min(pg, 20)</code>. When pm is larger than the sloped load, the checks screen names pm as the controlling case. That is normal on low-slope roofs with a small pg.</p>
+</section>
+
+<section>
+<h2>When does the unbalanced case apply?</h2>
+<p>From 1/2:12 (2.38°) through 7:12 (30.26°), section 7.6.1 asks for the unbalanced load in addition to the balanced one. The Design load screen flags it, and the checks screen repeats it in the hand-in summary. Outside that band only the balanced case is required.</p>
+</section>
+
+<section>
+<h2>How is the drift built?</h2>
+<p>The Drift screen uses Eq. 7.7-1: <code>hd = 0.43 × lu^(1/3) × (pg + 10)^(1/4) − 1.5</code>, with the windward expression taken as 0.75 of the same form and the larger of the two governing. Density comes from <code>γ = min(0.13 × pg + 14, 30)</code> pcf. Load <code>pd = hd × γ</code> sits over a width of 4 × hd; when the drift reaches the clear height, the app treats it as full height and keeps the width at 4 × hd with an 8 ft floor.</p>
+</section>
+
+<section>
+<h2>Units</h2>
+<p>Inputs and the main answers are US customary, psf and ft, because that is how the code is written and how drawings are checked. Every screen also echoes kPa, kg/m³ and metres, so a metric reviewer does not have to convert by hand.</p>
+</section>
+
+<section>
+<h2>Scope</h2>
+<p class="note">SnowLoad is a calculation aid for one roof plane at a time. It does not do load combinations, does not size members and does not replace the adopted code, the local amendment or a licensed engineer's judgment. Published by Xing Li as an independent product; not affiliated with or endorsed by ASCE or any building department.</p>
+</section>
+</div>
+</body>
+</html>
