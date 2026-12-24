@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — SlingLoad Rigging</title>
+<style>
+  :root{--ink:#0E1416;--sub:#6B7A80;--line:#DDE7E3;--brand:#1F6FEB;--bg:#F4F7FB}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  .wrap{max-width:720px;margin:0 auto;padding:32px 20px 48px}
+  h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
+  .meta{color:var(--sub);font-size:13px;margin:0 0 24px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 16px}
+  h2{font-size:17px;margin:0 0 10px}
+  p{margin:0 0 10px}
+  ul{margin:0;padding-left:20px}li{margin:7px 0}
+  a{color:var(--brand)}
+  code{background:#EEF2FA;padding:1px 5px;border-radius:4px;font-size:13px}
+  .note{font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Support — SlingLoad Rigging</h1>
+<p class="meta">Sling tension, hitch derating and centre of gravity split, on device</p>
+
+<section>
+<h2>Contact</h2>
+<p>Email <a href="mailto:463102527@qq.com">463102527@qq.com</a>. A useful message includes the load weight, the number of legs, the angle you entered, the hitch and the sling size, plus the number the app returned. We answer calculation questions and bug reports; we do not approve lift plans.</p>
+</section>
+
+<section>
+<h2>Where do the rated capacities come from?</h2>
+<p>Single-leg vertical working load limits are built in for three families: 6x19 IWRC wire rope (breaking strength divided by a design factor of 5), two-ply synthetic web slings and grade 80 chain (manufacturers' published vertical ratings, which are already working load limits). The app shows the table it used on every result screen. If your sling tag says something different, the tag wins.</p>
+</section>
+
+<section>
+<h2>Which inputs drive the answer?</h2>
+<ul>
+<li><code>weight</code> — the load, in lb or kg. Use the tag weight, not an estimate.</li>
+<li><code>legs</code> — how many legs share the load. Two legs at 60 degrees is the common case.</li>
+<li><code>angle</code> — degrees from horizontal, not from vertical. Vertical is 90 degrees.</li>
+<li><code>hitch</code> — vertical (x1.00), choker (x0.80) or basket (x2.00). The hitch changes the rating, not the tension.</li>
+<li><strong>Centre of gravity</strong> — two distances from the CoG to each pick point give the lever-rule split, so you can see which leg carries more.</li>
+</ul>
+</section>
+
+<section>
+<h2>Why does 45 degrees matter?</h2>
+<p>Tension is the leg's share of the load divided by <code>sin(angle)</code>. At 60 degrees the penalty is about 15 percent; at 45 degrees it is 41 percent; at 30 degrees the tension equals the whole load on that leg. The app warns below 45 degrees and again below 30, and it always shows the inward squeeze, <code>T x cos(angle)</code> per leg, that the load or a spreader bar has to resist.</p>
+</section>
+
+<section>
+<h2>Why does the short side carry more?</h2>
+<p>For a two point pick, each leg takes the load in inverse proportion to its distance from the centre of gravity: <code>leg1 = W x d2 / (d1 + d2)</code>. The Checks screen shows both shares and the resulting tensions, and it warns when the CoG is more than 15 percent off centre.</p>
+</section>
+
+<section>
+<h2>Units</h2>
+<p>Inputs and the main answers are US customary, pounds and feet, because sling tags and rigging charts are written that way. Every result also echoes kilograms, kilonewtons and newtons, so a metric reviewer does not have to convert by hand.</p>
+</section>
+
+<section>
+<h2>What the app does not do</h2>
+<p class="note">SlingLoad Rigging is a calculation aid for one lift at a time. It does not replace the sling tag, the manufacturer's rating table, the lift plan, the rigging inspection or the judgement of a qualified rigger. It does not model shock loading, side loading of hardware or multi-point pick geometry beyond two points. Published by Xing Li as an independent product; not affiliated with or endorsed by ASME or any training body.</p>
+</section>
+</div>
+</body>
+</html>
