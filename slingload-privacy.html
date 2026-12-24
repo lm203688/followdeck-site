@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — SlingLoad Rigging</title>
+<style>
+  :root{--ink:#0E1416;--sub:#6B7A80;--line:#DDE7E3;--brand:#1F6FEB;--bg:#F4F7FB}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  .wrap{max-width:720px;margin:0 auto;padding:32px 20px 48px}
+  h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
+  .meta{color:var(--sub);font-size:13px;margin:0 0 24px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 16px}
+  h2{font-size:17px;margin:0 0 10px}
+  p{margin:0 0 10px}
+  ul{margin:0;padding-left:20px}li{margin:7px 0}
+  a{color:var(--brand)}
+  .note{font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Privacy — SlingLoad Rigging</h1>
+<p class="meta">Last updated 24 December 2026</p>
+
+<section>
+<h2>Short version</h2>
+<p>SlingLoad Rigging does not collect, transmit or sell any data. Every calculation runs on your device. There is no account, no analytics SDK, no advertising SDK and no crash reporting that leaves the device.</p>
+</section>
+
+<section>
+<h2>What stays on the device</h2>
+<ul>
+<li>Your last rig inputs (weight, unit, leg count, angle, hitch, sling type and size) are stored locally so the app opens where you left it.</li>
+<li>The last result is written to a shared container so the widget, Spotlight and Siri can read it back. That container is app group storage on your own device.</li>
+<li>Deleting the app removes all of it. There is nothing to delete on a server, because no server is involved.</li>
+</ol>
+</section>
+
+<section>
+<h2>Permissions, and why they exist</h2>
+<p>These are requested only if you choose to use the matching feature, and all of the processing happens on the device:</p>
+<ul>
+<li><strong>Camera</strong> — optional read of the working load limit printed on a sling tag. The frame is recognised on the device and is not stored or uploaded.</li>
+<li><strong>Motion</strong> — optional read of a sling's angle while you hold the phone against it. Sensor samples are used in the moment and are not written to a file.</li>
+<li><strong>Location</strong> — optional stamp on your own lift log. The coordinate never leaves the device.</li>
+</ul>
+<p>Refusing any of them leaves the calculator fully usable; you type the values instead.</p>
+</section>
+
+<section>
+<h2>Purchases</h2>
+<p>The app is a one-time paid download. There is no subscription and no in-app purchase, so no purchase data is processed by the app at all. Apple processes the sale under its own privacy policy.</p>
+</section>
+
+<section>
+<h2>Children</h2>
+<p>The app is a rigging calculator for working professionals and is not directed at children. It collects nothing from anyone.</p>
+</section>
+
+<section>
+<h2>Changes</h2>
+<p>If a future version ever adds a feature that sends data anywhere, this page will say so before that version ships, and the App Store privacy label will change with it.</p>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>Questions about this page: <a href="mailto:463102527@qq.com">463102527@qq.com</a>. Published by Xing Li as an independent product.</p>
+</section>
+</div>
+</body>
+</html>
