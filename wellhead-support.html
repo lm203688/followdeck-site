@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — WellHead</title>
+<style>
+  :root{--ink:#0A1A24;--sub:#5B7C8A;--line:#D6E4EA;--brand:#C95F14;--bg:#F2F7F9}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  .wrap{max-width:720px;margin:0 auto;padding:32px 20px 48px}
+  h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
+  .meta{color:var(--sub);font-size:13px;margin:0 0 24px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 16px}
+  h2{font-size:17px;margin:0 0 10px}
+  p{margin:0 0 10px}
+  ul{margin:0;padding-left:20px}li{margin:7px 0}
+  a{color:var(--brand)}
+  code{background:#EAF3F6;padding:1px 5px;border-radius:4px;font-size:13px}
+  .note{font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Support — WellHead</h1>
+<p class="meta">Well pump total head, operating point and pressure tank sizing, on device</p>
+
+<section>
+<h2>Contact</h2>
+<p>Email <a href="mailto:463102527@qq.com">463102527@qq.com</a>. A useful message includes the pumping water level, the rise to the discharge point, the pressure switch setting, the pipe material and size and length, the pump series and the tank size, plus the numbers the app returned. We answer calculation questions and bug reports; we do not design or approve installations.</p>
+</section>
+
+<section>
+<h2>Where do the pump curves come from?</h2>
+<p>The app ships nine representative submersible series, named by their rated flow (10, 15, 20, 25, 35, 50, 75, 100, 120 gpm). Each is a parabolic curve through a published shutoff head and a run-out point; it is <strong>a typical shape for that flow class, not any manufacturer's published curve</strong>. The Flow screen always names the series it used. If you have the real curve for your pump, read the flow your well can deliver and compare it with this estimate.</p>
+</section>
+
+<section>
+<h2>Which inputs drive the answer?</h2>
+<ul>
+<li><code>pumping level</code> — depth to water while the pump is running, not the static level. This is the number that changes on a drought year.</li>
+<li><code>rise</code> — vertical lift from the well head to the discharge point.</li>
+<li><code>pressure switch setting</code> — cut-in pressure in psi. The head equivalent is <code>psi x 2.309</code> feet.</li>
+<li><code>pipe</code> — material, nominal size and total length. Friction uses Hazen-Williams with C = 150 for PVC, 140 for PE.</li>
+<li><strong>Pump series</strong> — sets the curve the app intersects with the system curve.</li>
+</ul>
+</section>
+
+<section>
+<h2>Why is the total head larger than the depth?</h2>
+<p>Total dynamic head is lift plus pressure head plus friction: 120 ft of lift, 92 ft for a 40 psi switch and 7 ft of pipe friction gives about 230 ft. Friction is usually the smallest term on a domestic well; if it grows past 15 percent of the total, the pipe is too small for that flow.</p>
+</section>
+
+<section>
+<h2>Why does a bigger pump not always help?</h2>
+<p>A larger series has more flow at low head but a lower shutoff head. If its shutoff head is below your static head, the curve never crosses the system curve and there is no operating point at all: the pump just sits at shutoff. The app reports that case instead of inventing a flow. Raise the water column, drop the switch pressure, or move to a series with a higher shutoff head.</p>
+</section>
+
+<section>
+<h2>Pressure tank numbers</h2>
+<p>Drawdown is the water a tank can deliver between cut-out and cut-in. For a bladder tank it is roughly the tank volume times the pressure ratio, about 30 percent when precharge is 2 psi below cut-in and cut-out is 50 psi. Starts per hour come from the pump's flow against that drawdown: <code>starts = 60 x gpm / drawdown</code>. Six starts an hour is the usual ceiling for a domestic pump, so the app solves backwards for the tank size that meets it.</p>
+</section>
+
+<section>
+<h2>Units</h2>
+<p>Inputs and main answers are US customary: feet, psi, gpm and gallons, because well charts and pump tags are written that way. Every result also echoes metres, kPa, litres per minute and litres, so a metric reader does not have to convert by hand.</p>
+</section>
+
+<section>
+<h2>What the app does not do</h2>
+<p class="note">WellHead is a calculation aid for one well at a time. It does not replace the pump manufacturer's curve, the well driller's log, the electrical protection, the pressure switch adjustment procedure or the judgement of a licensed installer. It does not model two-pump systems, constant pressure controllers, jet pumps or variable frequency drives. Published by Xing Li as an independent product; not affiliated with any pump manufacturer.</p>
+</section>
+</div>
+</body>
+</html>
