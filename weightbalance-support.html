@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support &amp; FAQ — WeightBalance</title>
+<style>
+  :root{--ink:#16213a;--sub:#5b6478;--line:#e6e9f0;--brand:#0f4c81;--bg:#f6f8fc}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:40px 0 8px}
+  h1{font-size:26px;margin:12px 0 4px;letter-spacing:-.01em}
+  .meta{color:var(--sub);font-size:13px;margin:0 0 24px}
+  main{padding-bottom:48px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 16px}
+  h2{font-size:17px;margin:0 0 10px}
+  h3{font-size:15px;margin:16px 0 4px}
+  h3:first-child{margin-top:0}
+  ul{margin:0;padding-left:20px}li{margin:7px 0}
+  a{color:var(--brand)}
+  .note{font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Support &amp; FAQ — WeightBalance</h1>
+<p class="meta">Load sheet, CG envelope and fuel burn for light aircraft</p>
+</header>
+<main>
+<section>
+<h2>Contact</h2>
+<p>Email: <a href="mailto:463102527@qq.com">463102527@qq.com</a></p>
+<p>In the app, open <strong>Feedback</strong> to compose a message in your system mail app. The app writes a draft and uploads nothing until you send it yourself.</p>
+</section>
+
+<section>
+<h2>Quick facts</h2>
+<ul>
+<li><strong>Platform:</strong> iPhone and iPad; Apple ecosystem only. Not on Android or web.</li>
+<li><strong>Language:</strong> English only.</li>
+<li><strong>Regions:</strong> all overseas App Store regions except mainland China.</li>
+<li><strong>Data posture:</strong> local-first; no account, no backend, no analytics SDK.</li>
+<li><strong>Pricing:</strong> one-time purchase at $6.99. No subscription, no in-app purchase.</li>
+</ul>
+</section>
+
+<section>
+<h2>What it does</h2>
+<ul>
+<li><strong>Load sheet</strong> — pick an aircraft, enter empty weight and empty arm from the latest weighing report, then pilot, front passenger, rear passenger, baggage and fuel. Fuel gallons convert to pounds at 6.0 lb/gal and are added at the fuel station arm.</li>
+<li><strong>Envelope</strong> — returns total weight, total moment, CG and percent MAC, checks all three limits (max gross, forward CG, aft CG) and marks how much margin is left on each. A sampled envelope plot shows the current point against the forward and aft limit lines.</li>
+<li><strong>Fuel burn</strong> — steps the same load through a ten-step burn, subtracting fuel weight and its moment each step, and shows weight and CG after every step so you can see the CG drifting aft (or forward, with fuel ahead of the datum) before it leaves the envelope.</li>
+<li><strong>Fix suggestions</strong> — when a load is out of limits, the app computes how much ballast to add at a station, or what unloading would bring it back inside, and lists which station is causing the moment.</li>
+<li><strong>Why</strong> — a short read-only explanation under each screen of what the numbers mean. It never rewrites a value.</li>
+</ul>
+</section>
+
+<section>
+<h2>Frequently asked questions</h2>
+<h3>Which aircraft are built in?</h3>
+<p>One synthetic demo aircraft, with numbers made up for demonstrating the screens. It is labelled as not for flight in the app. Every real aircraft you use is one you enter yourself with <strong>+ New from POH</strong>, copying the empty weight, arms, max gross, CG limits and MAC basis from your own approved handbook. Profiles you create stay on your device.</p>
+
+<h3>Why does the CG show in inches sometimes and percent MAC other times?</h3>
+<p>Percent MAC needs the MAC length and its leading edge arm. If you fill those in, the big number is percent MAC, which is what most handbooks quote. If you leave them blank, the app falls back to inches from the datum so it can still show a usable number instead of nothing.</p>
+
+<h3>How is the fuel burn trace calculated?</h3>
+<p>Each step removes a fixed increment of fuel, its weight at 6.0 lb/gal and its moment at the fuel arm you entered, then recomputes total weight, moment and CG. The table shows burned fuel, remaining weight and CG per step; any step that crosses a limit turns red.</p>
+
+<h3>The load is over the aft limit. What do I do?</h3>
+<p>The app tells you how much weight must come off the rear station, or how much ballast at a forward station would pull the CG back inside, and recalculates the result. Move the numbers in the load sheet and the envelope updates immediately.</p>
+
+<h3>Can I use this for dispatch or a checkride?</h3>
+<p>No. This is a planning aid, not an approved W&amp;B system. The legal source of truth for your flight is the FAA-approved AFM/POH for that specific aircraft, along with your operator's procedures. Use the app to see where you sit and how the CG moves as fuel burns; do the official calculation the way you were trained.</p>
+
+<h3>Does it store my aircraft and load sheets?</h3>
+<p>Only on device, under the names you give them. There is no account, no backend and no subscription, so nothing leaves the phone.</p>
+</section>
+
+<section>
+<h2>Known limits</h2>
+<p>WeightBalance is an estimating and planning tool. It does not carry type-specific data for any real aircraft, it is not approved for operational use, and it does not replace the AFM/POH, the aircraft's actual weighing report, the pilot's own computation or a qualified instructor's review. Values it returns are planning estimates only.</p>
+<p class="note">Last updated: December 27, 2026. WeightBalance is an independent product; it is not affiliated with, endorsed by, or sponsored by any aircraft manufacturer.</p>
+</section>
+</main>
+</div>
+</body>
+</html>
