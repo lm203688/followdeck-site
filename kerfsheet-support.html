@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — KerfSheet</title>
+<style>
+  :root{--ink:#0E1416;--sub:#6B7A80;--line:#DDE7E3;--brand:#1F6FEB;--bg:#F4F7FB}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  .wrap{max-width:720px;margin:0 auto;padding:32px 20px 48px}
+  h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
+  .meta{color:var(--sub);font-size:13px;margin:0 0 24px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 16px}
+  h2{font-size:17px;margin:0 0 10px}
+  p{margin:0 0 10px}
+  ul{margin:0;padding-left:20px}li{margin:7px 0}
+  a{color:var(--brand)}
+  code{background:#EEF2FA;padding:1px 5px;border-radius:4px;font-size:13px}
+  .note{font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Support — KerfSheet</h1>
+<p class="meta">Cut list layout, sheet count and yield, on device</p>
+
+<section>
+<h2>Contact</h2>
+<p>Email <a href="mailto:463102527@qq.com">463102527@qq.com</a>. A useful message includes the sheet size you picked, the part list (width, length, quantity and grain direction), the kerf you chose, and the sheet count the app returned. We answer calculation questions and bug reports; we do not design your cabinets.</p>
+</section>
+
+<section>
+<h2>Where do the sheet sizes come from?</h2>
+<p>Five presets are built in: 4x8 and 4x10 sheet goods, 5x5 Baltic birch, 49x97 metric MDF and a 30x84 door blank. Each preset stores the nominal size and a default edge trim, and the usable area is the sheet minus twice the trim. If your stack measures differently, change the trim rather than the board size, and the layout, sheet count and yield all move with it.</p>
+</section>
+
+<section>
+<h2>What does the kerf actually do?</h2>
+<ul>
+<li><code>thin</code> 0.087 in — a 2.2 mm blade on a small saw.</li>
+<li><code>standard</code> 0.126 in — a 3.2 mm combination blade, the default.</li>
+<li><code>thick</code> 0.150 in — a 3.8 mm table saw blade.</li>
+</ul>
+<p>Kerf is added between every piece, not subtracted once at the end. That is why a 4x8 sheet that fits four 24x48 pieces with no kerf drops to two pieces per sheet at 0.126 in. If the yield number surprises you, check the kerf first.</p>
+</section>
+
+<section>
+<h2>Why can a piece not be rotated?</h2>
+<p>Each part carries a grain direction: <code>length</code>, <code>width</code> or <code>none</code>. When grain runs along the length or the width, that piece is locked to that orientation and will not be rotated to fill a gap. Any piece that had to be turned anyway is listed as a grain violation on the board, so two doors of the same cabinet never end up running in different directions.</p>
+</section>
+
+<section>
+<h2>What is an offcut?</h2>
+<p>An offcut is the rectangle still cuttable at the end of a row and at the bottom of a sheet, given the placements already made. It is reported with its width, height and position, so you can check on the spot whether the remaining strip is big enough for one more drawer side before you commit the sheet.</p>
+</section>
+
+<section>
+<h2>Sheets needed versus area estimate</h2>
+<p>The area estimate is the parts' total area divided by the usable area and a target yield. The board count is what the layout actually produced. The two are shown side by side and the larger one wins, because a pure area estimate regularly promises a sheet the nest cannot deliver.</p>
+</section>
+
+<section>
+<h2>Units</h2>
+<p>Inputs and answers are in inches, because sheet goods and cabinet drawings are dimensioned that way. The metric MDF preset keeps its nominal size in inches and millimetres side by side, and the yield percentage is unit free.</p>
+</section>
+
+<section>
+<h2>What the app does not do</h2>
+<p class="note">KerfSheet is a cut list and yield calculator for sheet goods. It does not design furniture, does not produce a quote, does not model a CNC toolpath, and does not replace measuring the stack you actually bought. Always cut a test piece when the grain or the sheet thickness is unusual. Published by Xing Li as an independent product; not affiliated with or endorsed by any tool, blade or panel manufacturer.</p>
+</section>
+</div>
+</body>
+</html>
