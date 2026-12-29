@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — PourCure</title>
+<style>
+  :root{--ink:#0E1416;--sub:#6B7A80;--line:#DDE7E3;--brand:#1F6FEB;--bg:#F4F7FB}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  .wrap{max-width:720px;margin:0 auto;padding:32px 20px 48px}
+  h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
+  .meta{color:var(--sub);font-size:13px;margin:0 0 24px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 16px}
+  h2{font-size:17px;margin:0 0 10px}
+  p{margin:0 0 10px}
+  ul{margin:0;padding-left:20px}li{margin:7px 0}
+  a{color:var(--brand)}
+  code{background:#EEF2FA;padding:1px 5px;border-radius:4px;font-size:13px}
+  .note{font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Support — PourCure</h1>
+<p class="meta">Cure time and form removal, counted in hours above 50 F</p>
+
+<section>
+<h2>Contact</h2>
+<p>Email <a href="mailto:463102527@qq.com">463102527@qq.com</a>. A useful message includes the element you picked, the clear span, the smallest section dimension, the air temperature at placement, the cement type and target strength, and the temperature readings you logged. We answer questions about the tables the app uses and bug reports; we do not approve a mix design or sign off on a form removal.</p>
+</section>
+
+<section>
+<h2>Where the numbers come from</h2>
+<ul>
+<li><code>ACI 306R-16</code> Table 3.1 — concrete temperature as placed and maintained, and the minimum temperature as mixed at three air bands (above 30 F, 0 to 30 F, below 0 F), plus the drop allowed in the first 24 hours after protection ends.</li>
+<li><code>ACI 306R-16</code> Table 8.8 — curing period by cement type and by target strength, at two curing temperatures.</li>
+<li><code>ACI 347R-14</code> Table 5.7.2.3 — form removal time by element, with the span and live-load columns for the structural elements.</li>
+</ul>
+<p>Only the rows the app actually carries are printed in the tables above. Where a value was not available in full, the app does not guess it: the screen says the number needs checking against the standard or the project specification.</p>
+</section>
+
+<section>
+<h2>Why hours above 50 F, and not calendar days</h2>
+<p>347R defines the curing period before form removal as the number of hours, after placement, during which the concrete is above 50 F. That is a different quantity from elapsed time. A slab placed on Friday and left at 38 F over the weekend has aged three days and accumulated zero counted hours.</p>
+<p>PourCure therefore keeps two clocks side by side: elapsed time (which it prints as a real date and time) and counted hours (which is what the table actually asks for). If the counted hours are short, the app tells you how many are still missing instead of printing a date it cannot defend.</p>
+</section>
+
+<section>
+<h2>The placement check</h2>
+<p>Table 3.1 gives three numbers that people regularly mix up, so the Pour screen prints all three with their labels:</p>
+<ul>
+<li><strong>As placed and maintained</strong> — the concrete temperature the mix has to hold during protection. It depends only on the section size band.</li>
+<li><strong>Minimum as mixed</strong> — the temperature the concrete needs when it leaves the mixer, which is higher than the as placed value and depends on the air temperature band.</li>
+<li><strong>Drop after protection ends</strong> — how much the concrete may cool in the first 24 hours once protection is removed.</li>
+</ul>
+<p>If the air temperature you entered is below the as mixed value, the row turns amber. That is the app telling you the mix needs heated water or aggregate before it is placed — not a warning about the finished work.</p>
+</section>
+
+<section>
+<h2>Section and span bands</h2>
+<p>Section dimension bands are under 12 in, 12 to 36 in, 36 to 72 in, and over 72 in. Span bands are under 10 ft, 10 to 20 ft, and over 20 ft; a span of exactly 10 or exactly 20 ft falls in the middle band, which is the more conservative one. The band the app picked is printed next to the number so you can check it against the table rather than trusting an invisible threshold.</p>
+</section>
+
+<section>
+<h2>Logging temperatures</h2>
+<p>Readings can be entered at any spacing — one at dawn and one at dusk is fine. Before counting, the app interpolates your readings onto a one hour grid, which is why two readings an hour apart are the minimum. A single reading is not a curve and the app refuses to invent one.</p>
+<p>Below 50 F the counted hours do not advance, by definition of the table. If the concrete is cold, the app shows the deficit growing rather than a date drifting later.</p>
+</section>
+
+<section>
+<h2>What the app will not do</h2>
+<ul>
+<li>It does not interpolate between table rows. A strength target or a curing temperature that is not in the table is refused, not estimated.</li>
+<li>It does not offer hot weather provisions. Those come from a different document and are not in this version.</li>
+<li>It does not decide that a form is safe to remove. It reports the table value for the element and conditions you entered.</li>
+</ul>
+</section>
+
+<section>
+<h2>What it is not</h2>
+<p>PourCure is a planning tool. The project specification, the approved mix design, the ambient records on site and the cylinders tested from your own pour govern the work. Where the app and the contract documents disagree, the documents win.</p>
+<p class="note">Publisher: Xing Li, an independent developer. PourCure is not affiliated with ACI, and the app is not a copy of the standards: it carries the specific rows it uses, with the table numbers printed beside every result.</p>
+</section>
+</div>
+</body>
+</html>
