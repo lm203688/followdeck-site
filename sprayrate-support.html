@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — SprayMath</title>
+<style>
+  :root{--ink:#0A1418;--sub:#5B7A72;--line:#D5E4DD;--brand:#2F8F5B;--bg:#F2F8F4}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  .wrap{max-width:720px;margin:0 auto;padding:32px 20px 48px}
+  h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
+  .meta{color:var(--sub);font-size:13px;margin:0 0 24px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 16px}
+  h2{font-size:17px;margin:0 0 10px}
+  p{margin:0 0 10px}
+  ul{margin:0;padding-left:20px}li{margin:7px 0}
+  a{color:var(--brand)}
+  code{background:#EAF4EE;padding:1px 5px;border-radius:4px;font-size:13px}
+  .note{font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Support — SprayMath</h1>
+<p class="meta">Nozzle flow, gallons per acre and tank mixing, worked out on device</p>
+
+<section>
+<h2>Contact</h2>
+<p>Email <a href="mailto:463102527@qq.com">463102527@qq.com</a>. A useful message includes the ISO tip number and colour on the boom, the tip spacing, the pressure you actually run, your speed, the target rate, the tank size, the acres for the job, every product in the tank with its rate, and the numbers the app returned. We answer questions about the arithmetic and bug reports; we do not give agronomic advice, product recommendations or label interpretations.</p>
+</section>
+
+<section>
+<h2>Where do the nozzle numbers come from?</h2>
+<p>The app uses the ISO 10625 colour code (01 orange through 06 gray) and the published rated flow of each size at 40 psi. Flow at any other pressure is scaled by the square root of the pressure ratio, which is the standard nozzle relationship: <code>flow = rated x sqrt(psi / 40)</code>. These are the international size ratings, <strong>not any single manufacturer's catalog values</strong>, so a given tip from a given brand can differ slightly. Your tip chart and your label always win.</p>
+</section>
+
+<section>
+<h2>Which inputs drive the answer?</h2>
+<ul>
+<li><strong>Tip</strong> — sets the flow at the rated pressure; this is the only place the app gets a flow number from.</li>
+<li><code>pressure</code> — the pressure at the boom, not at the pump. Line losses sit between them.</li>
+<li><code>spacing</code> — nozzle spacing in inches, measured along the boom.</li>
+<li><code>speed</code> — ground speed in mph while spraying, not the tractor's top speed.</li>
+<li><code>tank</code> and <code>acres</code> — size the job; product rates turn into an actual load sheet.</li>
+</ul>
+</section>
+
+<section>
+<h2>Why did the rate change when I sped up?</h2>
+<p>Gallons per acre is inversely proportional to speed: <code>GPA = 5940 x GPM / (mph x spacing)</code>. Going from 9 to 12 mph cuts the rate by a quarter at the same tip and pressure. The app shows the reverse direction too — the speed that holds a target rate, and the pressure a tip needs to deliver it.</p>
+</section>
+
+<section>
+<h2>Why is pressure kept inside 30–60 psi?</h2>
+<p>That is the working window the app shades on the curve. Below roughly 30 psi most flat-fan tips stop forming a proper pattern and coverage falls apart; above roughly 60 psi drift and tip wear climb quickly. If your target rate cannot be met by any tip you own inside that window, the app says so and shows the closest tip instead of quietly going outside the window.</p>
+</section>
+
+<section>
+<h2>Why does the load sheet fill with water first?</h2>
+<p>Dry formulations and liquids take up volume. If you fill to the mark with product already in the tank, the tank overflows or the mix comes out short. The load sheet therefore lists the water to the mark first, then the products, which is also the order the mix screen puts them in: water conditioner, dry, suspension, emulsifier, soluble liquid, adjuvant or oil last.</p>
+</section>
+
+<section>
+<h2>When does a jar test get flagged?</h2>
+<p>Three or more products in one tank, an emulsifiable concentrate combined with a dry product, or a known antagonist pair. The app cannot see what is actually in the jugs, so it flags the combination and leaves the decision to you and your label.</p>
+</section>
+
+<section>
+<h2>Top-up after a part tank</h2>
+<p>Once you have sprayed part of a load, the remaining acres need a smaller amount than a full tank. Enter the acres already sprayed and the app returns the water and product to add for the rest, based on the same rate per acre. It assumes the tank was mixed uniformly, which is only true if you kept it agitated.</p>
+</section>
+
+<section>
+<h2>What the app does not do</h2>
+<p>No spray recommendations, no crop or weed advice, no product rates of its own, no label interpretation, no record keeping service. It is arithmetic on the tip rating you selected. Verify one boom section against a timed jar before trusting a whole tank.</p>
+<p class="note">Label directions and your state or provincial extension guidance always override anything this app returns.</p>
+</section>
+</div>
+</body>
+</html>
