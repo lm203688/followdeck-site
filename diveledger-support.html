@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — DiveLedger</title>
+<style>
+  :root{--ink:#0B1417;--sub:#69808A;--line:#D6E6EA;--brand:#0E7C8A;--bg:#F2F7F9}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  .wrap{max-width:720px;margin:0 auto;padding:32px 20px 48px}
+  h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
+  .meta{color:var(--sub);font-size:13px;margin:0 0 24px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 16px}
+  h2{font-size:17px;margin:0 0 10px}
+  p{margin:0 0 10px}
+  ul{margin:0;padding-left:20px}li{margin:7px 0}
+  a{color:var(--brand)}
+  .note{font-size:12px;color:var(--sub)}
+  .warn{background:#FFF6F0;border-color:#F0D8C4}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Support — DiveLedger</h1>
+<p class="meta">No account, no subscription, offline. Last updated: 2 January 2027</p>
+
+<section>
+<h2>How the numbers are made</h2>
+<p>DiveLedger computes no-decompression limits with the Bühlmann ZHL-16C nitrogen model: 16 tissue compartments, the a/b coefficients of the ZHL-16C set, a gradient factor pair applied to the tissues, and the depth converted to pressure with your choice of salt water (10.06 m per bar) or fresh water (10.36 m per bar). Altitude changes the surface pressure using the international standard atmosphere, so the same depth gives a shorter limit at altitude — which is correct.</p>
+<p>The limit you see is the time that compartment which reaches the surface gradient first can still spend at that depth and then ascend straight to the surface. It is not a stop schedule, and the app never prints one.</p>
+</section>
+
+<section>
+<h2>Common questions</h2>
+<ul>
+<li><b>Why does the limit drop so fast with depth?</b> Because it does. Nitrogen uptake is driven by the pressure difference, so 30 m gives roughly a third of the time of 18 m in the same compartment set.</li>
+<li><b>Why is the gradient factor preset on the Plan screen?</b> The same dive is a different limit at 100/100 and 70/70. Set the pair your computer uses so your plan and your computer agree.</li>
+<li><b>What is residual nitrogen time for?</b> It answers "I dived already, what is left for the next dive" without making you re-enter the first dive. Surface interval, the depth of the next dive, and the app gives the reduced limit.</li>
+<li><b>How is the flight interval decided?</b> 12 hours after a single no-deco dive, 18 hours after repetitive dives, 24 hours if you want the conservative option. Those are the usual agency and computer numbers, not a medical clearance.</li>
+<li><b>Where is my logbook?</b> On the device. Save a dive from the Plan screen; it lands on the Log screen. Export CSV writes a file you can share anywhere.</li>
+</ul>
+</section>
+
+<section class="warn">
+<h2>Safety</h2>
+<p>DiveLedger is a planning aid for dives inside the no-decompression limit. It is not a dive computer, it does not track your actual dive, and it does not replace your training, your certification limits or your computer. Verify every plan against your own computer and your agency's tables before you get in the water. Never plan a decompression dive with it — it has no stop schedule by design.</p>
+</section>
+
+<section>
+<h2>Permissions</h2>
+<ul>
+<li><b>Camera</b> (optional): reads a depth or a pressure gauge you point at, on the device, only when you tap read. Decline it and you type the numbers.</li>
+<li><b>Location</b> (optional): fills in altitude for an inland site. Decline it and you set altitude by hand.</li>
+<li><b>Motion</b> (optional): nothing is required from it; without it the app behaves the same.</li>
+</ul>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>Bug, wrong number or a feature you want: <a href="mailto:463102527@qq.com">463102527@qq.com</a>. Telling us the depth, the gas, the gradient factors and the number you expected helps more than anything else.</p>
+<p class="note">Publisher: Xing Li, an independent developer. DiveLedger is not affiliated with any dive computer, training agency or gas blender manufacturer.</p>
+</section>
+</div>
+</body>
+</html>
